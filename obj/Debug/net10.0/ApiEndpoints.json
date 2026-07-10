@@ -1,0 +1,12 @@
+[
+  {
+    "ContainingType": "EmployeeManagementApi.Controllers.HelloController",
+    "Method": "GetMessage",
+    "RelativePath": "api/Hello",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
